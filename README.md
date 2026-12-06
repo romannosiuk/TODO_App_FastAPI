@@ -106,6 +106,16 @@ uvicorn TodoApp.main:app --reload
 - Interactive API docs (Swagger): <http://127.0.0.1:8000/docs>
 - ReDoc: <http://127.0.0.1:8000/redoc>
 
+### Test user
+
+Log in with the **username** (not the email):
+
+| Username | Password  |
+|----------|-----------|
+| `FrankieCooper` | `12345@@` |
+
+The user must exist first: register it at `/auth/register-page`.
+
 ## API Overview
 
 ### Auth — `/auth`
